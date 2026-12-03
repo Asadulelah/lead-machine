@@ -2,6 +2,8 @@
 
 **448 qualified B2B leads, 285 with verified emails, for about $6. In one night. No Apollo, no Sales Navigator, no subscription.**
 
+For agencies, freelancers and B2B sellers who want a targeted prospect list with a real reason to write to each lead, without renting a data subscription.
+
 This is the exact pipeline, genericized. Three stages, all config-driven:
 
 ```
@@ -46,4 +48,4 @@ Maps can't verify revenue or headcount: use reviews + address + category as prox
 
 ---
 
-Built by [Asadulelah](https://github.com/Asadulelah). The night this pipeline first ran, the alternative quote was a $99/month data subscription.
+Built by [Asadulelah](https://asadulelah.com). I build custom software and AI systems for businesses. More open source: [asadulelah.com/lab](https://asadulelah.com/lab). The night this pipeline first ran, the alternative quote was a $99/month data subscription.
